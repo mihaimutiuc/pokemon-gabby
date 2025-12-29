@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  min-height:100vh;
+  width:100%;
+  background: linear-gradient(to bottom right,yellow,crimson);
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  padding:50px 0;
+}
+.container1{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  gap:15px;
+}
+.input{
+  border:2px solid yellow;
+  font-size: 2rem;
+  width:350px;
+  border-radius: 25px;
+  height:55px;
+  padding:20px;
+  outline: none;
+  
+}
+.buton{
+  border:2px solid darkgoldenrod;
+  font-size: 1.2rem;
+  width:110px;
+  border-radius: 25px;
+  height:55px;
+  background-color: brown;
+  transition:0.3s;
+  color:white;
+}
+.input:focus{
+  border:2px solid orangered;
+  
+}
+.card{
+  width:400px;
+  
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 2px 2px 15px black;
+  display:flex;
+  justify-content: flex-end;
+  flex-direction: column;
+  padding:20px;
+  display:none
+
+}
+.id{
+  font-size: 2rem;
+  text-align: right;
+}
+.name{
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.image{
+  width:100%;
+
+}
+@media(max-width:480px){
+  .card{
+    width:350px;
+  }
+  .container1{
+    font-size: 1.2rem;
+    flex-direction: column;
+  }
+}
+@media(max-width:360px){
+  .card{
+    width:300px;
+  }
+  .input{
+    width:300px;
+    font-size: 1.5rem;
+  }
+}
